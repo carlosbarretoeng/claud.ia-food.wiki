@@ -2,6 +2,8 @@
 
 Passo a passo para ativar a conta Meta Business e o número oficial da loja na WhatsApp Cloud API ([issue F0-01](https://github.com/carlosbarretoeng/claud.ia-food/issues/1)).
 
+> **Quando:** pelo [ADR-0004](https://github.com/carlosbarretoeng/claud.ia-food/blob/main/docs/decisoes/0004-gateway-de-mensagens-com-simulador.md), o desenvolvimento usa um simulador de WhatsApp; este guia é pré-requisito do **lançamento do MVP**. Comece a etapa 8 (verificação) algumas semanas antes de lançar.
+
 > **Segredos:** tokens de acesso, token de verificação do webhook, PIN do número e senha do app **nunca** vão para o repositório, issues ou Wiki. Guarde num gerenciador de senhas; no código, só variáveis de ambiente. IDs (WABA ID, Phone Number ID) não são segredos, mas também ficam no `.env`.
 
 ## Visão geral
