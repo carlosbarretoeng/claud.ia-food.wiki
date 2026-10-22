@@ -18,6 +18,13 @@
 
 Decisão de arquitetura relevante vira um ADR em `docs/decisoes/NNNN-titulo.md` (contexto, decisão, consequências).
 
+## Segredos (repositório público)
+
+- Proibido commitar ou colar em issues, PRs e Wiki: chaves de API, tokens, senhas, credenciais, certificado A1 e CSC.
+- Segredos só em variáveis de ambiente / gerenciador de segredos; no repositório apenas `.env.example` com valores fictícios.
+- Revise o diff antes de cada commit. Vazou? Revogue a chave na origem na hora — apagar o commit não basta.
+- Detalhes em [SECURITY.md](https://github.com/carlosbarretoeng/claud.ia-food/blob/main/SECURITY.md).
+
 ## Dados
 
 Nunca usar dados reais de clientes em código, testes ou logs; conversas de teste são anonimizadas (RNF-10, RNF-17).
