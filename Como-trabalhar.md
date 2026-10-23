@@ -10,7 +10,8 @@
 
 ## Branches e commits
 
-- Branch por issue: `feat/ATD-04-interpretar-pedido`, `fix/PED-05-impressao`.
+- **Fase de construção (atual):** commits direto na `main`, sempre com o CI verde. Branches e PRs voltam quando o sistema entrar em uso.
+- Depois disso, branch por issue: `feat/ATD-04-interpretar-pedido`, `fix/PED-05-impressao`.
 - Mensagem de commit começa pelo ID: `ATD-04: valida itens contra o cardápio`.
 - PR pequeno, com o modelo preenchido e `Closes #N`.
 
